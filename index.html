@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2F-4 Timetable</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .timetable {
+      display: grid;
+      grid-template-columns: 100px repeat(5, 1fr);
+      gap: 4px;
+    }
+
+    .time {
+      background: #e0e0e0;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .day {
+      background: #e0e0e0;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .lesson {
+      background: #d8eefe;
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 13px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    
+    .web { background: #d8f0ff; }
+    .math { background: #d8c5ff; }
+    .english { background: #ffdfb0; }
+    .sport { background: #ffd8d8; }
+    .business { background: #dcdcdc; }
+
+    .timetable div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>2F-4 Schedule</h1>
+
+  <div class="timetable">
+    <div class="time"></div>
+    <div class="day">Mon</div>
+    <div class="day">Tue</div>
+    <div class="day">Wed</div>
+    <div class="day">Thu</div>
+    <div class="day">Fri</div>
+
+    <div class="time">8:30<br>- 9:15</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson english">KM1. OH1.1-1.3<br>Кат</div>
+    <div class="lesson english">KM1. OH1.1-1.3<br>Кат</div>
+    <div class="lesson english">KM1. OH1.1-1.3<br>Кат</div>
+
+    <div class="time">9:20<br>- 10:05</div>
+    <div class="lesson english">Факультативтік ағылшын тілі</div>
+    <div class="lesson sport">ЖММ1. Дене қасиеттерін дамыту</div>
+    <div class="lesson math">KM2. OH 2.1-2.3 Math</div>
+    <div class="lesson math">KM2. OH 2.1-2.3 Math</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+
+    <div class="time">10:20<br>- 11:05</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson sport">ЖММ1. Дене қасиеттерін дамыту</div>
+
+    <div class="time">11:10<br>- 11:55</div>
+    <div class="lesson web">KM3.OH 3.1-3.3<br>Web-бағдарламалау</div>
+    <div class="lesson math">KM2. OH 2.1-2.3 Math</div>
+    <div class="lesson business">KM1.OH 1.4<br>Іскерлік шетел тілі</div>
+    <div class="lesson math">KM2. OH 2.1-2.3 Math</div>
+    <div class="lesson math">KM2. OH 2.1-2.3 Math</div>
+  </div>
+
+</body>
+</html>
